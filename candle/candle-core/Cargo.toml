@@ -1,0 +1,30 @@
+[package]
+name = "candle-core"
+version.workspace = true
+edition.workspace = true
+description.workspace = true
+repository.workspace = true
+keywords.workspace = true
+categories.workspace = true
+license.workspace = true
+
+[dependencies]
+byteorder = { workspace = true }
+gemm = { workspace = true }
+half = { workspace = true }
+float8 = { workspace = true }
+libc = { workspace = true, optional = true }
+libm = { workspace = true }
+memmap2 = { workspace = true }
+num-traits = { workspace = true }
+num_cpus = { workspace = true }
+rand = { workspace = true }
+rand_distr = { workspace = true }
+rayon = { workspace = true }
+safetensors = { workspace = true }
+thiserror = { workspace = true }
+yoke = { workspace = true }
+zip = { workspace = true, optional = true }
+
+[features]
+default = ["zip"]

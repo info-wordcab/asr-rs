@@ -1,0 +1,17 @@
+/target/
+**/target/
+*.wav
+*.mp3
+*.flac
+*.ogg
+*.safetensors
+*.gguf
+*.nemo
+*.ckpt
+*.bin
+*.pt
+*.pth
+model/
+*-model/
+.DS_Store
+**/.DS_Store
